@@ -1,0 +1,37 @@
+body {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  line-height: 27px;
+  color: #2d2829;
+  background-color: #fbebea;
+}
+
+.site-navigation-item a {
+  font-size: 13px;
+  line-height: 16px;
+  color: #2d2829;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.site-navigation-item a.active {
+  color: #f50049;
+}
+
+.promo h1 {
+  font-size: 78px;
+  line-height: 70px;
+}
+.phone {
+  font-weight: bold;
+  font-size: 13px;
+  line-height: 16px;
+  color: #2d2829;
+  text-decoration: none;
+}
+
+.advantages {
+  background-image: url("../img/berries.png");
+  background-position: left center;
+  background-repeat: no-repeat;
+}
